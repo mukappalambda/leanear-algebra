@@ -1,10 +1,14 @@
-import Mathlib.Data.Fin.VecNotation
-import Mathlib.Basic.Real.Basic
-import Mathlib.Tactic.Linarith
-import Mathlib.Tactic.Ring
+module
+
+public import Mathlib.Data.Fin.VecNotation
+public import Mathlib.Basic.Real.Basic
+public import Mathlib.Tactic.Linarith
+public import Mathlib.Tactic.Ring
 
 set_option linter.style.header false
 set_option linter.style.whitespace false
+
+@[expose] public section
 
 #check funext
 
